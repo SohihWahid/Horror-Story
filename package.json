@@ -1,0 +1,13 @@
+{
+  "name": "horror-story",
+  "version": "1.0.0",
+  "description": "Horror story sharing platform",
+  "license": "ISC",
+  "author": "Sohih Wahid",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
