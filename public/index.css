@@ -1,13 +1,22 @@
-/* body{
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    align-items: center;
-} */
-
+.nosifer-regular {
+  font-family: "Nosifer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body{
+    font-family: "Nosifer", sans-serif;
+    background-image: url('images/Halloween\ Raining\ GIF\ by\ Justin\ Gammon.gif');
+    background-size: cover;
+    color: white;
+}
+#icon{
+    height: 50px;
+    width: 50px;
+}
 #header-div{
     display: flex;
     justify-content:space-between;
+    align-items: center;
 }
 
 #body-div{
@@ -17,4 +26,14 @@
     text-align: center;
     justify-content: space-between;
     min-height: 95vh;
+}
+
+#title{
+    margin-top: 30px;
+    font-size: 50px;
+}
+#mdl-part{
+    font-size: 40px;
+    margin-bottom: 150px;
+    max-width: 70vh;
 }
