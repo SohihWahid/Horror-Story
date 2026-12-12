@@ -29,11 +29,45 @@ body{
 }
 
 #title{
-    margin-top: 30px;
+    margin-top: 10px;
     font-size: 50px;
+    max-width: 60vh;
+    text-shadow: 0px 0px 2px black;
 }
 #mdl-part{
     font-size: 40px;
     margin-bottom: 150px;
     max-width: 70vh;
+    text-shadow: 0px 0px 2px black;
+}
+.btn{
+    padding:5px 10px;
+    width: 100px;
+    background-color: white;
+    border-radius: 5px;
+    font-family: "Nosifer", sans-serif;
+    text-shadow: 2px 3px 8px black;
+    cursor: pointer;
+    color: rgb(134, 0, 0);
+}
+
+
+
+
+
+#new_body_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 95vh;
+}
+
+#new_title{
+    margin-bottom: 0px;
+    font-size: 20px;
+}
+#new_title2{
+    margin-top: 5px;
+    font-size: 35px;
 }
